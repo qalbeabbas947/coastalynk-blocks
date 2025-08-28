@@ -156,7 +156,7 @@ if( $display_type=='listing' ) {
 					<div class="coastalynk-latest-sidebar-image alignleft"  style="flex-basis: 50%">
 						<?php echo get_the_post_thumbnail( get_the_ID(), 'blog-sidebar-thumbnail', array( 'class' => 'alignleft' ) );?>
 					</div>
-					<div  style="flex-basis: 50%">
+					<div class="coastalynk-latest-sidebar-right" style="flex-basis: 50%">
 						<a class="coastalynk-latest-post-sidebar-title" href="<?php echo get_permalink();?>"><?php echo get_the_title();?></a>
 						<time datetime="<?php echo get_the_date();?>" class="coastalynk-post-sidebar-date"><?php echo get_the_date();?></time>
 					</div>
