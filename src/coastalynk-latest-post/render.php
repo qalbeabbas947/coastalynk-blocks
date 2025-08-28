@@ -30,9 +30,9 @@ if( isset( $attributes['category'] ) && !empty( $attributes['category'] ) ) {
 if( isset( $attributes['featured_posts'] ) && !empty( $attributes['featured_posts'] ) ) { 
 	$featured_posts = $attributes['featured_posts'];
 }
-
+$post_ids = explode( ',', $featured_posts );
 if( $display_type=='listing' ) {
-	$post_ids = explode( ',', $featured_posts );
+	
 	$args = array(
 		'post__in' => $post_ids
 	);
@@ -59,6 +59,10 @@ if( $display_type=='listing' ) {
 						<?php echo $featured->post_excerpt;?>
 					</div>
 				</div>
+				<!-- <div class="coastalynk-featured-post-item-bottom">
+					<div>asdadas</div>
+					<div><?php echo do_blocks('<!-- wp:socialsnap/social-share {"networks":"twitter\nfacebook\nlinkedin\nInstagram","shape":"circle","size":"regular","labels":"none"} /-->');?></div>
+				</div> -->
 			</div>
 		<?php
 	}
@@ -80,10 +84,17 @@ if( $display_type=='listing' ) {
 		while ( $latest_posts->have_posts() ) : $latest_posts->the_post();
 			?>
 				<div class="coastalynk-latest-post-item">
-					<div class="coastalynk-latest-post-featured-image alignleft" style="flex-basis: 50%">
-						<?php echo get_the_post_thumbnail( get_the_ID(), 'blog-list-thumbnail', array( 'class' => 'alignleft' ) );?>
+					<div class="coastalynk-latest-post-featured-image alignleft">
+						<?php 
+						if (wp_is_mobile()) {
+							echo get_the_post_thumbnail(get_the_ID(), 'blog-sidebar-thumbnail', array( 'class' => 'alignleft' ));
+						} else {
+							echo get_the_post_thumbnail( get_the_ID(), 'blog-list-thumbnail', array( 'class' => 'alignleft' ) );
+						}
+						
+						?>
 					</div>
-					<div class="coastalynk-latest-post-content" style="flex-basis: 50%">
+					<div class="coastalynk-latest-post-content">
 						<div class="coastalynk-latest-post-category">
 							<?php 
 								$categories = get_the_category($featured->ID);
@@ -129,6 +140,7 @@ if( $display_type=='listing' ) {
 	$args = array(
 		'post_type'      => $post_type,
 		'posts_per_page' => $limit, // Number of posts per page
+		'post__not_in'   => $post_ids,
 		'post_status'    => 'publish',
 		'orderby'        => 'date',
 		'order'          => 'DESC'
