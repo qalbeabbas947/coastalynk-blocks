@@ -1,0 +1,627 @@
+/*!*********************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/coastalynk-business-directory/style.scss ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************/
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+.coastalynk-business-directory-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px 5%;
+}
+
+.coastalynk-business-directory-sidebar {
+  flex: 1 1 25%;
+  max-width: 100%;
+  margin-right: 20px;
+}
+
+.coastalynk-business-directory-content {
+  flex: 1 1 75%;
+  max-width: 100%;
+}
+
+.coastalynk-business-directory-sidebar-content {
+  background-color: #F2F4F7;
+  border: none;
+}
+
+.coastalynk-business-directory-sidebar-content-item-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--wp--preset--color--text-blue);
+  display: flex;
+  justify-content: space-between;
+}
+
+.coastalynk-business-directory-content-sort-bar {
+  background-color: #F2F4F7;
+  align-items: center;
+  height: 59px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.coastalynk-business-directory-content-sort-bar-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.coastalynk-business-directory-content-sort-bar-item {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--wp--preset--color--text-blue);
+  padding: 10px 20px;
+  border-radius: 5px;
+  background-color: #FFFFFF;
+  margin: 5px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+}
+
+.coastalynk-business-directory-sidebar-content-top {
+  display: none;
+}
+
+.coastalynk-business-directory-content-sort-bar-item:hover {
+  background-color: var(--wp--preset--color--text-blue);
+  color: white;
+}
+
+.coastalynk-business-directory-active {
+  background-color: var(--wp--preset--color--text-blue);
+  color: white;
+}
+
+.coastalynk-business-directory-filter-popup {
+  display: none; /* Hidden by default */
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #F2F4F7;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1001;
+  width: 50%;
+}
+
+.coastalynk-business-directory-filter-popup .coastalynk-business-directory-sidebar-content-item {
+  background-color: white;
+  border-bottom: none;
+  margin-bottom: 10px;
+  padding: 20px;
+}
+
+.coastalynk-business-directory-filter-popup .coastalynk-business-directory-sidebar-content-buttons {
+  background-color: white;
+  border-bottom: none;
+}
+
+.coastalynk-business-directory-filter-popup .coastalynk-business-directory-sidebar-content-top {
+  background-color: white;
+  display: block;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.coastalynk-business-directory-sidebar-content-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.coastalynk-business-directory-filter-popup .coastalynk-business-directory-sidebar-content {
+  padding: 20px;
+  height: 70vh;
+  overflow-y: auto;
+}
+
+.coastalynk-business-directory-popup-overlay {
+  display: none; /* Hidden by default */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+.coastalynk-business-directory-content-sort-bar-select {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--wp--preset--color--text-blue);
+  padding: 10px 20px;
+  border-radius: 5px;
+  background-color: #FFFFFF;
+  margin: 5px;
+  width: auto;
+  height: 40px;
+}
+
+.coastalynk-business-directory-sidebar-content-item-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--wp--preset--color--text-blue);
+  padding: 10px 0 0 0;
+}
+
+.coastalynk-business-directory-sidebar-content-item-data-search {
+  width: 100%;
+  padding: 10px 0px;
+  border-radius: 5px;
+  position: relative; /* Essential for positioning the icon */
+  display: inline-block; /* Or block, depending on layout */
+  border: none;
+}
+
+.coastalynk-business-directory-sidebar-content-item-data-search-input {
+  padding-left: 28px; /* Adjust padding to make space for the icon */
+  width: 100%;
+  border: 1px solid #F2F4F7;
+  border-radius: 5px;
+  outline: none;
+  height: 47px; /* Example height */
+}
+
+.coastalynk-business-directory-sidebar-content-item-data-search-icon {
+  position: absolute;
+  left: 10px; /* Adjust as needed */
+  top: 50%;
+  transform: translateY(-50%); /* Vertically center the icon */
+  pointer-events: none; /* Prevents the icon from interfering with input clicks */
+}
+
+.coastalynk-business-directory-sidebar-content-item {
+  border-bottom: 1px solid #C2CDDA;
+  padding: 0 20px;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--wp--preset--color--text-black);
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+
+.coastalynk-business-directory-sidebar-content-item:last-child {
+  border-bottom: none;
+}
+
+.coastalynk-business-directory-sidebar-content-item-data ul {
+  list-style-type: none; /* Removes default bullets */
+  margin: 0; /* Removes default margin */
+  padding: 0; /* Removes default padding */
+}
+
+.coastalynk-business-directory-sidebar-content-item-data input[type=checkbox] {
+  margin-right: 5px;
+}
+
+.coastalynk-business-directory-sidebar-content-item-data {
+  margin-top: 10px;
+}
+
+.coastalynk-business-directory-sidebar-content-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #F2F4F7;
+}
+
+.coastalynk-business-directory-sidebar-content-buttons a {
+  font-size: 1rem;
+  color: var(--wp--preset--color--text-blue);
+}
+
+.coastalynk-business-directory-sidebar-content-buttons button {
+  font-size: 1rem;
+  background-color: var(--wp--preset--color--text-blue);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+}
+
+.coastalynk-latest-business-directory-item {
+  background-color: rgba(242, 244, 247, 0.2);
+  border: 1px solid #F2F4F7;
+  margin-top: 24px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: normal;
+}
+
+.coastalynk-latest-business-directory-item img.coastalynk-business-directory-list-thumbnail {
+  width: 100%;
+  max-width: 100%;
+}
+
+.coastalynk-business-directory-content {
+  flex: 1 1 75%;
+  max-width: 100%;
+  margin-right: 20px;
+  padding: 20px;
+}
+
+.coastalynk-business-directory-list-content-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+
+.coastalynk-business-directory-list-content-left {
+  flex: 1 1 50%;
+  display: inline-flex;
+  align-items: baseline;
+  max-width: 100%;
+}
+
+.coastalynk-business-directory-list-flag {
+  padding-left: 5px;
+  vertical-align: middle;
+  line-height: 2;
+}
+
+.coastalynk-business-directory-list-types {
+  line-height: 2;
+  vertical-align: middle;
+}
+
+.coastalynk-business-directory-list-content-right {
+  display: inline-flex;
+  justify-content: flex-end;
+  flex: 1 1 50%;
+  max-width: 100%;
+  align-items: flex-end;
+}
+
+.coastalynk-business-directory-sidebar-content-filter-button {
+  font-size: 1rem;
+  background-color: var(--wp--preset--color--text-blue);
+  color: white;
+  padding: 14px 20px;
+  margin-right: 5px;
+  border-radius: 5px;
+  border: none;
+  text-decoration: none;
+}
+
+.coastalynk-business-directory-list-types-button {
+  font-size: 1rem;
+  background-color: var(--wp--preset--color--text-blue);
+  color: white;
+  padding: 5px;
+  border: none;
+}
+
+.coastalynk-business-directory-list-content-middle {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.coastalynk-business-directory-marrine-sentinel {
+  display: inline-flex;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.coastalynk-business-directory-ports {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  min-height: 94px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.coastalynk-business-directory-ports a {
+  background-color: white;
+  border-radius: 10px;
+  padding: 7px 10px;
+  margin: 5px;
+  text-decoration: none;
+  font-size: 0.875rem;
+  display: inline-block;
+  border: 1px solid #D9D9D9;
+}
+
+.coastalynk-business-directory-ports img {
+  border-radius: 50%;
+}
+
+.coastalynk-business-directory-ports {
+  display: inline-flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/***************************/
+.coastalynk-latest-business-directory-item-list .coastalynk-business-directory-ports-wrapper {
+  background: #F2F4F7;
+  border-left: 4px solid #317EC6;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.coastalynk-latest-business-directory-item-list .coastalynk-business-directory-ports-title {
+  width: 25%;
+  font-size: 1.125rem;
+  font-weight: bold;
+}
+
+.coastalynk-business-directory-grid-excrypt {
+  border-bottom: 1px solid #F2F4F7;
+}
+
+.coastalynk-business-directory-content-sort-bar-filter-button {
+  font-size: 1rem;
+  background-color: var(--wp--preset--color--text-blue);
+  color: white;
+  padding: 14px 20px;
+  margin-right: 5px;
+  border-radius: 5px;
+  border: none;
+  text-decoration: none;
+}
+
+.coastalynk-business-directory-filter-popup .coastalynk-business-directory-sidebar-content-item {
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.coastalynk-business-directory-filter-popup .coastalynk-business-directory-ports-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+}
+
+.coastalynk-business-directory-dropdown-arrow {
+  display: none;
+}
+
+.coastalynk-business-directory-filter-popup .coastalynk-business-directory-dropdown-arrow {
+  transition: transform 0.3s ease-out;
+  cursor: pointer;
+  display: block;
+}
+
+.coastalynk-business-directory-filter-popup .coastalynk-business-directory-sidebar-content-item-data {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  padding: 0 10px; /* Adjust padding for collapsed state */
+}
+
+/* Expanded state */
+.coastalynk-business-directory-filter-popup .coastalynk-business-directory-sidebar-content-item.expanded .coastalynk-business-directory-sidebar-content-item-data {
+  max-height: 200px; /* Adjust as needed to fit content */
+  padding: 10px; /* Adjust padding for expanded state */
+}
+
+.coastalynk-business-directory-filter-popup .coastalynk-business-directory-sidebar-content-item.expanded .coastalynk-business-directory-dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+/**************************************************/
+.coastalynk-latest-business-directory-item-list .coastalynk-business-directory-grid-ship-type {
+  display: none;
+}
+
+.coastalynk-latest-business-directory-item-list .coastalynk-business-directory-top-right-column {
+  display: none;
+}
+
+.coastalynk-latest-business-directory-item-list .coastalynk-business-directory-featured-image {
+  flex: 1 1 25%;
+  max-width: 100%;
+  padding: 20px;
+}
+
+.coastalynk-latest-business-directory-item-list .coastalynk-business-directory-grid-excrypt {
+  display: none;
+}
+
+.coastalynk-latest-business-directory-item-list .coastalynk-business-directory-listing-title {
+  display: block;
+}
+
+.coastalynk-latest-business-directory-item-list .coastalynk-business-directory-listing-rating {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.coastalynk-latest-business-directory-item-list .coastalynk-business-directory-top-left-column {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background: white;
+  border: 1px solid #F2F4F7;
+}
+
+.coastalynk-business-directory-marrine-broker {
+  font-size: 1rem;
+}
+
+.coastalynk-latest-business-directory-item-list .coastalynk-business-directory-list-types-general {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.coastalynk-latest-business-directory-item-list .coastalynk-business-directory-grid-bottom {
+  display: none;
+}
+
+.coastalynk-latest-business-directory-item-list {
+  width: 100%;
+  max-width: 100%;
+}
+
+/**************************************************/
+.coastalynk-latest-business-directory-item-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-grid-ship-type {
+  display: block;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-top-left-column {
+  display: flex;
+  height: 100%;
+  width: 50%;
+  max-width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-top-right-column {
+  width: 50%;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-ports-wrapper {
+  margin-top: 10px;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-featured-image {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  padding: 5% 5% 0px 5%;
+  color: white;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-bottom-featured-image {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 0px 5% 5% 5%;
+  color: white;
+  background-color: var(--wp--preset--color--logoblue);
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-type-of-company {
+  background-color: white;
+  color: var(--wp--preset--color--text-blue);
+  border-radius: 5px;
+  padding: 5px 10px;
+  font-size: 0.875rem;
+  border: none;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-grid-ship-type {
+  font-size: 1rem;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-company-title {
+  height: 105px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-company-rating {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-image-ship-type img {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-top-right-column {
+  margin-left: 7px;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-grid-excrypt {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-listing-title {
+  display: none;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-listing-rating {
+  display: none;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-list-types-general {
+  display: none;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-featured-image {
+  background-color: var(--wp--preset--color--logoblue);
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+.coastalynk-latest-business-directory-item-grid .coastalynk-business-directory-grid-bottom {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  background: #F2F4F7;
+}
+
+.coastalynk-latest-business-directory-items-grid-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.coastalynk-latest-business-directory-item-grid {
+  width: 33%;
+  max-width: 100%;
+}
+
+/*# sourceMappingURL=style-index.css.map*/

@@ -1,12 +1,12 @@
 <?php
 // This file is generated. Do not modify it manually.
 return array(
-	'blog-posts-list' => array(
+	'coastalynk-business-directory' => array(
 		'$schema' => 'https://schemas.wp.org/trunk/block.json',
 		'apiVersion' => 3,
-		'name' => 'create-block/blog-posts-list',
+		'name' => 'create-block/coastalynk-business-directory',
 		'version' => '0.1.0',
-		'title' => 'Blog Posts List',
+		'title' => 'Coastalynk Business Directory',
 		'category' => 'coastalynk-category',
 		'icon' => 'smiley',
 		'description' => 'Example block scaffolded with Create Block tool.',
@@ -16,32 +16,11 @@ return array(
 		'supports' => array(
 			'html' => false
 		),
-		'textdomain' => 'blog-posts-list',
+		'textdomain' => 'coastalynk-business-directory',
 		'editorScript' => 'file:./index.js',
 		'editorStyle' => 'file:./index.css',
 		'style' => 'file:./style-index.css',
 		'render' => 'file:./render.php',
-		'viewScript' => 'file:./view.js'
-	),
-	'coastalynk-blocks' => array(
-		'$schema' => 'https://schemas.wp.org/trunk/block.json',
-		'apiVersion' => 3,
-		'name' => 'create-block/coastalynk-blocks',
-		'version' => '0.1.0',
-		'title' => 'Coastalynk Blocks',
-		'category' => 'coastalynk-category',
-		'icon' => 'smiley',
-		'description' => 'Example block scaffolded with Create Block tool.',
-		'example' => array(
-			
-		),
-		'supports' => array(
-			'html' => false
-		),
-		'textdomain' => 'coastalynk-blocks',
-		'editorScript' => 'file:./index.js',
-		'editorStyle' => 'file:./index.css',
-		'style' => 'file:./style-index.css',
 		'viewScript' => 'file:./view.js'
 	),
 	'coastalynk-latest-post' => array(
