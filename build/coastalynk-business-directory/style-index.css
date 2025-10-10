@@ -624,4 +624,41 @@
   max-width: 100%;
 }
 
+@media (max-width: 768px) {
+  .coastalynk-latest-business-directory-item-grid {
+    width: 50%;
+  }
+  #coastalynk-business-directory-content-sort-bar-grid, #coastalynk-business-directory-content-sort-bar-list {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .coastalynk-latest-business-directory-item-grid {
+    width: 100%;
+    border-bottom: 1px solid #F2F4F7;
+  }
+  #coastalynk-business-directory-content-sort-bar-grid, #coastalynk-business-directory-content-sort-bar-list {
+    display: none;
+  }
+  .coastalynk-business-directory-content-sort-bar {
+    flex-direction: column;
+  }
+  .coastalynk-latest-business-directory-items-grid-wrapper {
+    margin-top: 30px;
+  }
+  .coastalynk-business-directory-content-sort-bar-right {
+    margin-top: 10px;
+  }
+  div#coastalynk-business-directory-content-sort-bar-showing-profiles {
+    padding: 6px 0px;
+  }
+  .coastalynk-business-directory-content-sort-bar-filter-button, div#coastalynk-business-directory-content-sort-bar-showing-profiles {
+    font-size: 0.75rem;
+  }
+  .coastalynk-business-directory-filter-popup {
+    width: 90%;
+    height: auto;
+  }
+}
+
 /*# sourceMappingURL=style-index.css.map*/

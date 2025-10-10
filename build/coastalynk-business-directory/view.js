@@ -3,6 +3,26 @@
   !*** ./src/coastalynk-business-directory/view.js ***!
   \***************************************************/
 document.addEventListener('DOMContentLoaded', function () {
+  const isMobile = {
+    Android: function () {
+      return navigator.userAgent.match(/Android/i);
+    },
+    BlackBerry: function () {
+      return navigator.userAgent.match(/BlackBerry/i);
+    },
+    iOS: function () {
+      return navigator.userAgent.match(/iPhone|iPad|iPod/i);
+    },
+    Opera: function () {
+      return navigator.userAgent.match(/Opera Mini/i);
+    },
+    Windows: function () {
+      return navigator.userAgent.match(/IEMobile/i) || navigator.userAgent.match(/WPDesktop/i);
+    },
+    any: function () {
+      return isMobile.Android() || isMobile.BlackBerry() || isMobile.iOS() || isMobile.Opera() || isMobile.Windows();
+    }
+  };
   const Directory_Search = {
     elements: document.getElementsByClassName("coastalynk-latest-business-directory-item"),
     button_events: function () {
@@ -88,6 +108,16 @@ document.addEventListener('DOMContentLoaded', function () {
       Directory_Search.load_popup();
       Directory_Search.close_popup();
       Directory_Search.expand_collapse();
+      if (Directory_Search.isTablet() || isMobile.any()) {
+        document.getElementById("coastalynk-business-directory-content-sort-bar-grid").click();
+      }
+    },
+    isTablet: function () {
+      const userAgent = navigator.userAgent.toLowerCase();
+      const isiPad = /ipad/.test(userAgent);
+      const isAndroidTablet = /android/.test(userAgent) && !/mobile/.test(userAgent);
+      const isWindowsTablet = /windows/.test(userAgent) && /touch/.test(userAgent);
+      return isiPad || isAndroidTablet || isWindowsTablet;
     }
   };
   Directory_Search.init();
