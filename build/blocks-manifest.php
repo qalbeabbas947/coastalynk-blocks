@@ -9,7 +9,7 @@ return array(
 		'title' => 'Coastalynk Business Directory',
 		'category' => 'coastalynk-category',
 		'icon' => 'smiley',
-		'description' => 'Example block scaffolded with Create Block tool.',
+		'description' => 'Coastalynk Business Directory.',
 		'example' => array(
 			
 		),
@@ -17,6 +17,28 @@ return array(
 			'html' => false
 		),
 		'textdomain' => 'coastalynk-business-directory',
+		'editorScript' => 'file:./index.js',
+		'editorStyle' => 'file:./index.css',
+		'style' => 'file:./style-index.css',
+		'render' => 'file:./render.php',
+		'viewScript' => 'file:./view.js'
+	),
+	'coastalynk-directory-single-post' => array(
+		'$schema' => 'https://schemas.wp.org/trunk/block.json',
+		'apiVersion' => 3,
+		'name' => 'create-block/coastalynk-directory-single-post',
+		'version' => '0.1.0',
+		'title' => 'Coastalynk Directory Single Post Page',
+		'category' => 'coastalynk-category',
+		'icon' => 'smiley',
+		'description' => 'Coastalynk Directory Single Post Page.',
+		'example' => array(
+			
+		),
+		'supports' => array(
+			'html' => false
+		),
+		'textdomain' => 'coastalynk-directory-single-post',
 		'editorScript' => 'file:./index.js',
 		'editorStyle' => 'file:./index.css',
 		'style' => 'file:./style-index.css',
@@ -31,7 +53,7 @@ return array(
 		'title' => 'Coastalynk Latest Post',
 		'category' => 'coastalynk-category',
 		'icon' => 'smiley',
-		'description' => 'Example block scaffolded with Create Block tool.',
+		'description' => 'Coastalynk Latest Post',
 		'attributes' => array(
 			'listing_type' => array(
 				'type' => 'string',

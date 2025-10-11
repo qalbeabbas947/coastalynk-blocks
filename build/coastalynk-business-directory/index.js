@@ -8,7 +8,7 @@
   \******************************************************/
 /***/ ((module) => {
 
-module.exports = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"create-block/coastalynk-business-directory","version":"0.1.0","title":"Coastalynk Business Directory","category":"coastalynk-category","icon":"smiley","description":"Example block scaffolded with Create Block tool.","example":{},"supports":{"html":false},"textdomain":"coastalynk-business-directory","editorScript":"file:./index.js","editorStyle":"file:./index.css","style":"file:./style-index.css","render":"file:./render.php","viewScript":"file:./view.js"}');
+module.exports = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"create-block/coastalynk-business-directory","version":"0.1.0","title":"Coastalynk Business Directory","category":"coastalynk-category","icon":"smiley","description":"Coastalynk Business Directory.","example":{},"supports":{"html":false},"textdomain":"coastalynk-business-directory","editorScript":"file:./index.js","editorStyle":"file:./index.css","style":"file:./style-index.css","render":"file:./render.php","viewScript":"file:./view.js"}');
 
 /***/ }),
 

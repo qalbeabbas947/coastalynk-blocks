@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "create-block/coastalynk-directory-single-post",
+  "version": "0.1.0",
+  "title": "Coastalynk Directory Single Post Page",
+  "category": "coastalynk-category",
+  "icon": "smiley",
+  "description": "Coastalynk Directory Single Post Page.",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "textdomain": "coastalynk-directory-single-post",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

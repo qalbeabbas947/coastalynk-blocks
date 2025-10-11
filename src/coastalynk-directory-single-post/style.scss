@@ -1,0 +1,217 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+$general_font_size: 1rem;
+.coastalynk-directory-single-post-wrapper {
+	padding: 20px 10%;
+	font-size: $general_font_size;
+}
+
+.coastalynk-directory-single-post-content{
+	display: flex;
+	flex-direction: row;
+	justify-content: space-evenly;
+	margin-top: 2rem;
+}
+
+.coastalynk-directory-single-post-left-content{
+	flex: 1 1 66%;
+	// border: 1px solid var(--wp--preset--color--logoblue);
+	.coastalynk-directory-single-post-overview-box {
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		align-items: flex-start;
+		border: 1px solid #C2CDDA;
+		background-color: white;
+		padding: 20px;
+		margin-top: 30px;
+		.coastalynk-directory-single-post-overview-box-content{
+			p{
+				font-size: 1rem;
+				margin: 10px 0;
+			}
+			.coastalynk-directory-single-post-overview-box-content-facilities{
+				display: flex;
+				flex-direction: row;
+				justify-content: flex-start;
+				align-items: flex-start;
+				flex-wrap: wrap;
+
+				.coastalynk-directory-single-post-overview-box-content-facility {
+					margin-right: 20px;
+				}
+			}
+		}
+	}
+	.coastalynk-directory-single-post-contact-box {
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		align-items: flex-start;
+		border: 1px solid #C2CDDA;
+		background-color: white;
+		padding: 20px;
+		margin-top: 30px;
+		.coastalynk-directory-single-post-contact-content{
+			margin-top: 5px;
+			display: flex;
+			flex-direction: row;
+			justify-content: space-between;
+			align-items: flex-start;
+			flex-wrap: wrap;
+			width: 100%;
+			div{
+				margin: 5px;
+			}
+		}
+	}
+	.coastalynk-directory-single-post-review-box {
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		align-items: flex-start;
+		border: 1px solid #C2CDDA;
+		background-color: white;
+		padding: 20px;
+		margin-top: 30px;
+	}
+	h2{
+		background-image: url(./directory-single-post-wave.png);
+		background-repeat: no-repeat;
+		background-position: left bottom;
+		padding-bottom: 16px !important;
+		font-size: 1.75rem;
+	}
+}
+
+.coastalynk-directory-single-post-right-content{
+	flex: 1 1 30%;
+	margin-left: 40px;
+	// border: 1px solid var(--wp--preset--color--logoblue);
+}
+.coastalynk-directory-single-post-right-content{
+	.coastalynk-business-directory-image-single-post{
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		border: 1px solid #C2CDDA;
+		background-color: white;
+		padding: 10px;
+	}
+
+	.coastalynk-business-directory-openning-hour-single-post{
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		align-items: flex-start;
+		border: 1px solid #C2CDDA;
+		background-color: white;
+		padding: 20px;
+		margin-top: 30px;
+		.coastalynk-business-directory-openning-hour-single-post-list{
+			width: 100%;
+			padding: 12px 0;
+			li{
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				border-bottom: 1px dotted var(--wp--preset--color--logoblue);
+				width: 100%;
+				padding: 12px 0;
+			}
+		}
+	}
+
+	.coastalynk-business-directory-location-map-single-post{
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		align-items: flex-start;
+		border: 1px solid #C2CDDA;
+		background-color: white;
+		padding: 20px;
+		margin-top: 30px;
+	}
+
+	.coastalynk-business-directory-ports-served-single-post{
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		align-items: flex-start;
+		border: 1px solid #C2CDDA;
+		background-color: white;
+		padding: 20px;
+		margin-top: 30px;
+		.coastalynk-business-directory-ports-served {
+			margin-top: 16px;
+
+			.coastalynk-business-directory-ports-served-item{
+				 background-color: #F2F4F7;
+				padding: 9px;
+				font-size: 0.875rem;
+				border-radius: 5px;
+				margin-right: 5px;
+				display: inline-block;
+				margin-top: 5px;
+				text-decoration: none;
+			}
+
+			.coastalynk-business-directory-ports-served-item:hover{
+				background-color: #dadee4;
+				
+			}
+		}
+		
+		
+	}
+	
+	h2{
+		background-image: url(./directory-single-post-wave.png);
+		background-repeat: no-repeat;
+		background-position: left bottom;
+		padding-bottom: 16px !important;
+		font-size: 1.75rem;
+	}
+}
+
+
+.coastalynk-directory-single-post-left-content{
+	.coastalynk-directory-single-post-title-box{
+		background-color: #F2F4F7;
+		padding: 30px;
+		border: 1px solid #C2CDDA;
+	}
+	.coastalynk-directory-single-post-title-row{
+		display: flex;
+		flex-direction: row;
+		justify-content: flex-start;
+		align-items: center;
+	}
+
+	.coastalynk-directory-single-post-title-row {
+		
+		h1{
+			margin-right: 12px;
+			font-size: 2.625rem;
+		}
+		img{
+			margin-right: 12px;
+		}
+		span{
+			font-size: $general_font_size;
+		}
+		.coastalynk-directory-single-post-address-row {
+			margin: 5px;
+		}	
+		
+		.coastalynk-directory-single-post-rating-row {
+			margin: 5px;
+		}	
+
+		
+	}
+}

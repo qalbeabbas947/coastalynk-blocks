@@ -8,7 +8,7 @@
   \***********************************************/
 /***/ ((module) => {
 
-module.exports = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"create-block/coastalynk-latest-post","version":"0.1.0","title":"Coastalynk Latest Post","category":"coastalynk-category","icon":"smiley","description":"Example block scaffolded with Create Block tool.","attributes":{"listing_type":{"type":"string","default":""},"post_type":{"type":"string","default":""},"category":{"type":"string","default":""},"limit":{"type":"string","default":"10"},"featured_posts":{"type":"string","default":""}},"supports":{"html":false},"textdomain":"coastalynk-latest-post","editorScript":"file:./index.js","editorStyle":"file:./index.css","style":"file:./style-index.css","render":"file:./render.php","viewScript":"file:./view.js"}');
+module.exports = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"create-block/coastalynk-latest-post","version":"0.1.0","title":"Coastalynk Latest Post","category":"coastalynk-category","icon":"smiley","description":"Coastalynk Latest Post","attributes":{"listing_type":{"type":"string","default":""},"post_type":{"type":"string","default":""},"category":{"type":"string","default":""},"limit":{"type":"string","default":"10"},"featured_posts":{"type":"string","default":""}},"supports":{"html":false},"textdomain":"coastalynk-latest-post","editorScript":"file:./index.js","editorStyle":"file:./index.css","style":"file:./style-index.css","render":"file:./render.php","viewScript":"file:./view.js"}');
 
 /***/ }),
 

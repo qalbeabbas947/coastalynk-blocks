@@ -6,7 +6,7 @@
   "title": "Coastalynk Latest Post",
   "category": "coastalynk-category",
   "icon": "smiley",
-  "description": "Example block scaffolded with Create Block tool.",
+  "description": "Coastalynk Latest Post",
   "attributes": {
     "listing_type": {
       "type": "string",

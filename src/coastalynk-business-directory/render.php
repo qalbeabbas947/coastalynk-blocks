@@ -9,7 +9,7 @@ $limit = "10";
 if( isset( $attributes['post_type'] ) && !empty( $attributes['post_type'] ) ) { 
 	$post_type = $attributes['post_type'];
 } else {
-	$post_type = "post";
+	$post_type = "business_directory";
 }
 
 if( isset( $attributes['limit'] ) && !empty( $attributes['limit'] ) ) { 
