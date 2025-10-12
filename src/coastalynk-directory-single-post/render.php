@@ -114,8 +114,44 @@ if( isset(  $post ) && isset( $post->ID ) ) {
 					</div>
 					<div class="coastalynk-directory-single-post-review-box">
 						<h2><?php echo __( 'Review', 'coastalynk-blocks' );?></h2>
-						<div class="coastalynk-directory-single-post-contact-content">
-
+						<div class="coastalynk-directory-single-post-contact-review">
+							<form>
+								<div class="coastalynk-directory-single-post-review-upload-row">
+									<div class="coastalynk-directory-single-post-review-general">
+										<?php echo __( 'Your rating for this listing', 'coastalynk-blocks' );?>
+										<div class="coastalynk-directory-single-post-review-rating-row">
+											<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+											<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+											<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+											<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+											<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star-half.png'; ?>" />
+										</div>
+									</div>
+									<div class="coastalynk-directory-single-post-review-button">
+										<button class="coastalynk-directory-single-post-review-button-upload"><?php echo __( 'Upload', 'coastalynk-blocks' );?></button>
+									</div>
+								</div>	
+								<div class="coastalynk-directory-single-post-review-upload-row">
+									<div class="coastalynk-directory-single-post-review-field-half">
+										<?php echo __( 'Name', 'coastalynk-blocks' );?>
+										<input type="text" name="review_name" id="review_name" placeholder="<?php echo __( 'Enter your name', 'coastalynk-blocks' );?>" />
+									</div>
+									<div class="coastalynk-directory-single-post-review-field-half">
+										<?php echo __( 'Email', 'coastalynk-blocks' );?>
+										<input type="email" name="review_name" id="review_name" placeholder="<?php echo __( 'Enter your email', 'coastalynk-blocks' );?>" />
+									</div>
+								</div>
+								<div class="coastalynk-directory-single-post-review-upload-row">
+									<div class="coastalynk-directory-single-post-review-field-full">
+										<?php echo __( 'Write Review', 'coastalynk-blocks' );?>
+										<textarea name="review_name" id="review_name" placeholder="<?php echo __( 'Review', 'coastalynk-blocks' );?>"></textarea>
+									</div>
+									
+								</div>
+								<div class="coastalynk-directory-single-post-review-upload-row">
+									<button class="coastalynk-directory-single-post-review-button-upload"><?php echo __( 'Submit Review', 'coastalynk-blocks' );?></button>
+								</div>
+							</form>
 						</div>
 					</div>
 				</div>
@@ -182,6 +218,328 @@ if( isset(  $post ) && isset( $post->ID ) ) {
 					</div>
 				</div>
 			</div>
+			
 		</div>
+		<!-- <div class="coastalynk-directory-single-post-content-related-companies">
+			<h2><?php echo __( 'Related Companies', 'coastalynk-blocks' );?></h2>	
+			<ul class="coastalynk-business-directory-related-companies-single-post-list">
+				<li>
+					<div class="coastalynk-related-companies-box">
+						<div class="coastalynk-related-companies-box-upper-row">
+							<div class="coastalynk-related-companies-box-upper-row-left">
+								<img src="<?php echo get_template_directory_uri() . '/assets/images/test-logo.png'; ?>" />
+							</div>
+							<div class="coastalynk-related-companies-box-upper-row-right">
+								<div class="coastalynk-related-companies-box-upper-row-right-flag-profile">
+									<input type="button" name="search" id="search" class="coastalynk-related-companies-button" value="<?php echo __( 'Shipping', 'coastalynk-blocks' );?>" />
+									<span><img src="http://localhost:8089/wp-content/plugins/coastalynk-datalastic-api/images/flags/ng.jpg" width="18px" alt="Nigeria" /></span>
+								</div>
+								<div class="coastalynk-related-companies-box-upper-row-right-title">
+									Company Name
+								</div>
+								<div class="coastalynk-related-companies-box-upper-row-right-type">
+									Oil and Gas
+								</div>
+								<div class="coastalynk-related-companies-box-upper-row-right-rating">
+									<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+									<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+									<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+									<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+									<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star-half.png'; ?>" />
+								</div>
+							</div>
+						</div>
+						<div class="coastalynk-related-companies-box-bottom-row">
+							<div class="coastalynk-related-companies-box-bottom-row-left">
+								<a href="javascript:;" name="search" id="search" class="coastalynk-related-companies-button"><?php echo __( 'Visit Profile', 'coastalynk-blocks' );?></a>
+							</div>
+							<div class="coastalynk-related-companies-box-bottom-row-right">
+								<img src="<?php echo get_template_directory_uri();?>/assets/images/national-documentation-e-portal.png" width="41px" alt="national documentation e-portal" />
+								<img src="<?php echo get_template_directory_uri();?>/assets/images/fedrel-ministry-of-marine.png" width="41px" alt="fedrel ministry of marine" />
+								<img src="<?php echo get_template_directory_uri();?>/assets/images/niwa.png" width="41px" alt="niwa" />
+							</div>
+						</div>
+					</div>
+				</li>
+				<li>
+					<div class="coastalynk-related-companies-box">
+						Related Companies 2
+					</div>
+				</li>	
+			</ul>
+		</div> -->
+<div class="coastalynk-directory-single-post-content-related-companies">
+	<h2><?php echo __( 'Related Companies', 'coastalynk-blocks' );?></h2>
+	<div class="coastalynk-business-directory-related-companies-single-post-list carousel-container">
+        <div class="carousel">
+            <div class="coastalynk-related-companies-box">
+				<div class="coastalynk-related-companies-box-upper-row">
+					<div class="coastalynk-related-companies-box-upper-row-left">
+						<img src="<?php echo get_template_directory_uri() . '/assets/images/test-logo.png'; ?>" />
+					</div>
+					<div class="coastalynk-related-companies-box-upper-row-right">
+						<div class="coastalynk-related-companies-box-upper-row-right-flag-profile">
+							<input type="button" name="search" id="search" class="coastalynk-related-companies-button" value="<?php echo __( 'Shipping', 'coastalynk-blocks' );?>" />
+							<span><img src="http://localhost:8089/wp-content/plugins/coastalynk-datalastic-api/images/flags/ng.jpg" width="18px" alt="Nigeria" /></span>
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-title">
+							Company Name
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-type">
+							Oil and Gas
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-rating">
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star-half.png'; ?>" />
+						</div>
+					</div>
+				</div>
+				<div class="coastalynk-related-companies-box-bottom-row">
+					<div class="coastalynk-related-companies-box-bottom-row-left">
+						<a href="javascript:;" name="search" id="search" class="coastalynk-related-companies-button"><?php echo __( 'Visit Profile', 'coastalynk-blocks' );?></a>
+					</div>
+					<div class="coastalynk-related-companies-box-bottom-row-right">
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/national-documentation-e-portal.png" width="41px" alt="national documentation e-portal" />
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/fedrel-ministry-of-marine.png" width="41px" alt="fedrel ministry of marine" />
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/niwa.png" width="41px" alt="niwa" />
+					</div>
+				</div>
+			</div>
+           <div class="coastalynk-related-companies-box">
+				<div class="coastalynk-related-companies-box-upper-row">
+					<div class="coastalynk-related-companies-box-upper-row-left">
+						<img src="<?php echo get_template_directory_uri() . '/assets/images/test-logo.png'; ?>" />
+					</div>
+					<div class="coastalynk-related-companies-box-upper-row-right">
+						<div class="coastalynk-related-companies-box-upper-row-right-flag-profile">
+							<input type="button" name="search" id="search" class="coastalynk-related-companies-button" value="<?php echo __( 'Shipping', 'coastalynk-blocks' );?>" />
+							<span><img src="http://localhost:8089/wp-content/plugins/coastalynk-datalastic-api/images/flags/ng.jpg" width="18px" alt="Nigeria" /></span>
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-title">
+							Company Name
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-type">
+							Oil and Gas
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-rating">
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star-half.png'; ?>" />
+						</div>
+					</div>
+				</div>
+				<div class="coastalynk-related-companies-box-bottom-row">
+					<div class="coastalynk-related-companies-box-bottom-row-left">
+						<a href="javascript:;" name="search" id="search" class="coastalynk-related-companies-button"><?php echo __( 'Visit Profile', 'coastalynk-blocks' );?></a>
+					</div>
+					<div class="coastalynk-related-companies-box-bottom-row-right">
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/national-documentation-e-portal.png" width="41px" alt="national documentation e-portal" />
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/fedrel-ministry-of-marine.png" width="41px" alt="fedrel ministry of marine" />
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/niwa.png" width="41px" alt="niwa" />
+					</div>
+				</div>
+			</div>
+           <div class="coastalynk-related-companies-box">
+				<div class="coastalynk-related-companies-box-upper-row">
+					<div class="coastalynk-related-companies-box-upper-row-left">
+						<img src="<?php echo get_template_directory_uri() . '/assets/images/test-logo.png'; ?>" />
+					</div>
+					<div class="coastalynk-related-companies-box-upper-row-right">
+						<div class="coastalynk-related-companies-box-upper-row-right-flag-profile">
+							<input type="button" name="search" id="search" class="coastalynk-related-companies-button" value="<?php echo __( 'Shipping', 'coastalynk-blocks' );?>" />
+							<span><img src="http://localhost:8089/wp-content/plugins/coastalynk-datalastic-api/images/flags/ng.jpg" width="18px" alt="Nigeria" /></span>
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-title">
+							Company Name
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-type">
+							Oil and Gas
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-rating">
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star-half.png'; ?>" />
+						</div>
+					</div>
+				</div>
+				<div class="coastalynk-related-companies-box-bottom-row">
+					<div class="coastalynk-related-companies-box-bottom-row-left">
+						<a href="javascript:;" name="search" id="search" class="coastalynk-related-companies-button"><?php echo __( 'Visit Profile', 'coastalynk-blocks' );?></a>
+					</div>
+					<div class="coastalynk-related-companies-box-bottom-row-right">
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/national-documentation-e-portal.png" width="41px" alt="national documentation e-portal" />
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/fedrel-ministry-of-marine.png" width="41px" alt="fedrel ministry of marine" />
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/niwa.png" width="41px" alt="niwa" />
+					</div>
+				</div>
+			</div>
+           <div class="coastalynk-related-companies-box">
+				<div class="coastalynk-related-companies-box-upper-row">
+					<div class="coastalynk-related-companies-box-upper-row-left">
+						<img src="<?php echo get_template_directory_uri() . '/assets/images/test-logo.png'; ?>" />
+					</div>
+					<div class="coastalynk-related-companies-box-upper-row-right">
+						<div class="coastalynk-related-companies-box-upper-row-right-flag-profile">
+							<input type="button" name="search" id="search" class="coastalynk-related-companies-button" value="<?php echo __( 'Shipping', 'coastalynk-blocks' );?>" />
+							<span><img src="http://localhost:8089/wp-content/plugins/coastalynk-datalastic-api/images/flags/ng.jpg" width="18px" alt="Nigeria" /></span>
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-title">
+							Company Name
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-type">
+							Oil and Gas
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-rating">
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star-half.png'; ?>" />
+						</div>
+					</div>
+				</div>
+				<div class="coastalynk-related-companies-box-bottom-row">
+					<div class="coastalynk-related-companies-box-bottom-row-left">
+						<a href="javascript:;" name="search" id="search" class="coastalynk-related-companies-button"><?php echo __( 'Visit Profile', 'coastalynk-blocks' );?></a>
+					</div>
+					<div class="coastalynk-related-companies-box-bottom-row-right">
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/national-documentation-e-portal.png" width="41px" alt="national documentation e-portal" />
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/fedrel-ministry-of-marine.png" width="41px" alt="fedrel ministry of marine" />
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/niwa.png" width="41px" alt="niwa" />
+					</div>
+				</div>
+			</div>
+            <div class="coastalynk-related-companies-box">
+				<div class="coastalynk-related-companies-box-upper-row">
+					<div class="coastalynk-related-companies-box-upper-row-left">
+						<img src="<?php echo get_template_directory_uri() . '/assets/images/test-logo.png'; ?>" />
+					</div>
+					<div class="coastalynk-related-companies-box-upper-row-right">
+						<div class="coastalynk-related-companies-box-upper-row-right-flag-profile">
+							<input type="button" name="search" id="search" class="coastalynk-related-companies-button" value="<?php echo __( 'Shipping', 'coastalynk-blocks' );?>" />
+							<span><img src="http://localhost:8089/wp-content/plugins/coastalynk-datalastic-api/images/flags/ng.jpg" width="18px" alt="Nigeria" /></span>
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-title">
+							Company Name
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-type">
+							Oil and Gas
+						</div>
+						<div class="coastalynk-related-companies-box-upper-row-right-rating">
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star.png'; ?>" />
+							<img width="20px" src="<?php echo get_template_directory_uri() . '/assets/images/yellow-rate-star-half.png'; ?>" />
+						</div>
+					</div>
+				</div>
+				<div class="coastalynk-related-companies-box-bottom-row">
+					<div class="coastalynk-related-companies-box-bottom-row-left">
+						<a href="javascript:;" name="search" id="search" class="coastalynk-related-companies-button"><?php echo __( 'Visit Profile', 'coastalynk-blocks' );?></a>
+					</div>
+					<div class="coastalynk-related-companies-box-bottom-row-right">
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/national-documentation-e-portal.png" width="41px" alt="national documentation e-portal" />
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/fedrel-ministry-of-marine.png" width="41px" alt="fedrel ministry of marine" />
+						<img src="<?php echo get_template_directory_uri();?>/assets/images/niwa.png" width="41px" alt="niwa" />
+					</div>
+				</div>
+			</div>
+        </div>
+        
+        <div class="carousel-nav">
+            <button class="nav-button prev">&#10094;</button>
+            <button class="nav-button next">&#10095;</button>
+        </div>
+        
+        <div class="carousel-indicators">
+            <div class="indicator active"></div>
+            <div class="indicator"></div>
+            <div class="indicator"></div>
+        </div>
+    </div>
+</div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const carousel = document.querySelector('.carousel');
+            const items = document.querySelectorAll('.coastalynk-related-companies-box');
+            const prevButton = document.querySelector('.prev');
+            const nextButton = document.querySelector('.next');
+            const indicators = document.querySelectorAll('.indicator');
+            
+            let currentIndex = 0;
+            const itemsPerView = getItemsPerView();
+            const totalSlides = Math.ceil(items.length / itemsPerView);
+            
+            function getItemsPerView() {
+                if (window.innerWidth < 480) return 1;
+                if (window.innerWidth < 768) return 2;
+                return 3;
+            }
+            
+            function updateCarousel() {
+                const itemWidth = 100 / itemsPerView;
+                const translateX = -currentIndex * itemWidth;
+                carousel.style.transform = `translateX(${translateX}%)`;
+                
+                // Update indicators
+                indicators.forEach((indicator, index) => {
+                    indicator.classList.toggle('active', index === currentIndex);
+                });
+            }
+            
+            function nextSlide() {
+                if (currentIndex < totalSlides - 1) {
+                    currentIndex++;
+                } else {
+                    currentIndex = 0;
+                }
+                updateCarousel();
+            }
+            
+            function prevSlide() {
+                if (currentIndex > 0) {
+                    currentIndex--;
+                } else {
+                    currentIndex = totalSlides - 1;
+                }
+                updateCarousel();
+            }
+            
+            // Event listeners
+            prevButton.addEventListener('click', prevSlide);
+            nextButton.addEventListener('click', nextSlide);
+            
+            // Indicator click events
+            indicators.forEach((indicator, index) => {
+                indicator.addEventListener('click', () => {
+                    currentIndex = index;
+                    updateCarousel();
+                });
+            });
+            
+            // Handle window resize
+            window.addEventListener('resize', function() {
+                const newItemsPerView = getItemsPerView();
+                if (newItemsPerView !== itemsPerView) {
+                    currentIndex = 0;
+                    updateCarousel();
+                }
+            });
+            
+            // Initialize carousel
+            updateCarousel();
+        });
+
+
+    </script>
+	
 	<?php
 }
